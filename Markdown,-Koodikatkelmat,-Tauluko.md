@@ -40,10 +40,6 @@ Taulukot luodaan pystyviivojen `|` tai tavuviivojen `-` avulla. Seuraavassa esim
 | Englanti | Suomi | Käyttötarkoitus |
 |---|---|---|
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
-
-
-![image](https://github.com/user-attachments/assets/356611c7-9685-4467-a48d-59751341ffb6)
-
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta | Poistaa kirjaimen kursorin oikealta puolelta.
 Delete | Korjausnäppäin | Poistaa kirjaimen kursorin oikealta puolelta
 Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki
@@ -71,3 +67,6 @@ kulmasulkeet | angle brackets | `〈 〉`  `<` ja `SHIFT` + `>`
 Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript)saadaan aikaiseksi `<sup> indeksi </sup>`. Alanindeksi (subscript) taas tehdään `<sub> indeksi </sub> merkinnällä.`
 
 Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
+
+
+![image](https://github.com/user-attachments/assets/356611c7-9685-4467-a48d-59751341ffb6)
