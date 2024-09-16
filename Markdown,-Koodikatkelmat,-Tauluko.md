@@ -5,6 +5,31 @@
 Koodikatkelmille eli snippeteille on oma merkintä, jota ei löydy painikkeista. Se tehdään kolmella `-merkillä.
 
 ```python
+kaverit = "Matti Majia Juho"
+kaverit2 = kaverit.split(" ")
+for kaveri in kaverit2:
+    print("Tervehdys " + kaveri) #tehtävä 3
+
+nimi = input("anna nimi muodossa Etunimi Sukunimi = ")
+email = ""
+for kirjain in nimi:
+    if kirjain == "Ä":
+        kirjain = "A"
+    elif kirjain == "Ö":
+        kirjain = "O"
+    email += kirjain
+email = email.lower().replace(" ",".") + "@domain.fi"
+print(email) #tehtävä 4
+
+onko_at_merkki = False
+for kirjain in email:
+    if kirjain == "@":
+        onko_at_merkki = True
+        break
+if onko_at_merkki:
+    print("Sähköpostiosoite on hyväksyttävässä muodossa.")
+else:
+    print("Sähköpostiosoite ei ole hyväksyttävässä muodossa.") #tehtävä 5
 
 ```
 
@@ -15,6 +40,10 @@ Taulukot luodaan pystyviivojen `|` tai tavuviivojen `-` avulla. Seuraavassa esim
 | Englanti | Suomi | Käyttötarkoitus |
 |---|---|---|
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
+
+
+![image](https://github.com/user-attachments/assets/356611c7-9685-4467-a48d-59751341ffb6)
+
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta | Poistaa kirjaimen kursorin oikealta puolelta.
 Delete | Korjausnäppäin | Poistaa kirjaimen kursorin oikealta puolelta
 Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki
