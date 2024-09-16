@@ -25,3 +25,20 @@ Back tick | Accent grav | ```-merkki  Markdown koodin: alku ja loppu
 Tick | Accent equ | `´`-merkki
 Slash | Kauttaviiva | `/`-merkki
 Back slash | Kenoviiva | `\`-merkki
+
+### Harjoitus1
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä taulukko, johon tulee 3 saraketta: Nimi suomeksi, Nimi englanniksi ja Symboli ja näppäinkomento.
+
+| Suomi | Englanti | Symboli sekä näppäinkomento | 
+|---|---|---|
+kaarisulkeet | arch brackets | `()`   `VAIHTO` + `8` ja `VAIHTO` + `9` 
+hakasulkeet | square brackets | `[]`  `ALT GR` + `8` ja `ALT GR` + `9`
+aaltosulkeet | braces | `{}`  `ALT GR` + `7` ja `ALT GR` + `0`
+kulmasulkeet | angle brackets | `〈 〉`  `<` ja `SHIFT` + `>` 
+
+> ⚠️ Githubin markdown ei tue ylä ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen.
+
+## Ala- ja yläindeksit 
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript)saadaan aikaiseksi `<sup> indeksi </sup>`. Alanindeksi (subscript) taas tehdään `<sub> indeksi </sub> merkinnällä.`
+
+Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
